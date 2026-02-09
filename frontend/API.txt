@@ -1,0 +1,62 @@
+- 注册登录 > 注册 [设置个人资料与密码](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/284680761e0.md): 
+- 注册登录 > 注册 [设置用户角色并关联亲属手机号](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/284695295e0.md): 
+- 注册登录 > 注册 [验证手机号](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/284661649e0.md): 
+- 注册登录 > 登录 [短信验证码登录](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285124048e0.md): 
+- 注册登录 > 登录 [密码登录](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285130145e0.md): 
+- 注册登录 [发送短信验证码](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/284582868e0.md): 
+- 注册登录 [获取图形验证码](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285122700e0.md): 
+- 健康档案 [更新血压数据](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285223946e0.md): 
+- 健康档案 [获取血压数据](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285818488e0.md): 
+- 健康档案 [更新血糖数据](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285819490e0.md): 
+- 健康档案 [获取血糖趋势](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285819669e0.md): 
+- 健康档案 [更新心率数据](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285819754e0.md): 
+- 健康档案 [获取24小时心率](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285821248e0.md): 
+- 健康档案 [与昨日心率对比](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285821570e0.md): 
+- 健康档案 [同步健康数据给子女](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/285821653e0.md): 
+- 历史记录 [获取问诊记录列表](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286021290e0.md): 
+- 历史记录 [获取问诊详情](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286025908e0.md): 
+- 历史记录 [获取AI诊断总结](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286028621e0.md): 
+- 历史记录 [获取问诊对话详情](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286032506e0.md): 
+- 历史记录 [同步历史记录](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286034270e0.md): 
+- 历史记录 [获取关联老人列表](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286572614e0.md): 
+- 历史记录 [获取指定老人的历史记录](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286572731e0.md): 
+- 历史记录 [同步指定老人的历史记录工具](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286573376e0.md): 
+- 我的界面 > 个人资料 [获取个人资料](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286576783e0.md): 
+- 我的界面 > 个人资料 [更新个人资料](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286576979e0.md): 
+- 我的界面 > 个人资料 [上传头像](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286577413e0.md): 
+- 我的界面 > 家庭成员 [获取家庭成员列表](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286856511e0.md): 
+- 我的界面 > 家庭成员 [获取家庭成员头像](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286857738e0.md): 
+- 我的界面 > 家庭成员 [添加家庭成员](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286864854e0.md): 
+- 我的界面 > 家庭成员 [移除家庭成员](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286867638e0.md): 
+- 我的界面 > 账户安全设置 [更新安全设置](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286868918e0.md): 
+- 我的界面 > 账户安全设置 [更新隐私设置](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286875922e0.md): 
+- 我的界面 > 账户安全设置 [更新通知设置](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286878026e0.md): 
+- 我的界面 > 账户安全设置 [修改密码](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286880014e0.md): 
+- 我的界面 > 紧急联系人管理 [获取紧急联系人列表](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286884922e0.md): 
+- 我的界面 > 紧急联系人管理 [添加紧急联系人](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286886920e0.md): 
+- 我的界面 > 紧急联系人管理 [更新紧急联系人](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286888620e0.md): 
+- 我的界面 > 紧急联系人管理 [删除紧急联系人](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286890145e0.md): 
+- 用药提醒 [添加用药提醒](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286996135e0.md): 
+- 用药提醒 [上传药品图片](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/286999352e0.md): 
+- 用药提醒 [获取药品图片](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287002877e0.md): 
+- 用药提醒 [获取用药提醒列表](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287009901e0.md): 
+- 用药提醒 [更新用药提醒](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287012205e0.md): 
+- 用药提醒 [标记用药状态](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287013698e0.md): 
+- 用药提醒 [获取日期用药提醒](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287017503e0.md): 
+- 用药提醒 [同步用药提醒数据（老人）](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287018854e0.md): 
+- 用药提醒 [同步用药提醒数据（子女）](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287019848e0.md): 
+- 用药提醒 [删除用药提醒](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/287020486e0.md): 
+- 用药提醒推送 [设备注册](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/288413456e0.md): 
+- 用药提醒推送 [设备注销](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/288416231e0.md): 
+- AI问诊 > 图文问诊 [上传身体部位图片](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289448640e0.md): 
+- AI问诊 > 图文问诊 [选择常见症状](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289449765e0.md): 
+- AI问诊 > 图文问诊 [设置疼痛程度](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289451341e0.md): 
+- AI问诊 > 图文问诊 [设置持续时间](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289451517e0.md): 
+- AI问诊 > 图文问诊 [提交图文问诊](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289451660e0.md): 
+- AI问诊 > 图文问诊 [获取图文问诊结果](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289461798e0.md): 
+- AI问诊 > 图文问诊 [获取诊断详细信息](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289464433e0.md): 
+- AI问诊 > 语音问诊 [上传语音进行问诊](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289516144e0.md): 
+- AI问诊 > 语音问诊 [获取语音问诊总结](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289528341e0.md): 
+- AI问诊 > 视频问诊 [语音上传](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289541969e0.md): 
+- AI问诊 > 视频问诊 [图片上传](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289546277e0.md): 
+- AI问诊 > 视频问诊 [获取问诊总结](https://apifox.com/apidoc/shared/11bd5f77-6452-442f-81ef-c00b8bb6817e/289546647e0.md): 
